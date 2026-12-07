@@ -1,0 +1,156 @@
+{
+  "checkedAt": "2026-12-06T22:19:04.499Z",
+  "source": "OpenStreetMap via Overpass API",
+  "results": [
+    {
+      "slug": "didi-gldani-lake",
+      "district": "gldani",
+      "verified": true,
+      "osm": "way/20642088",
+      "osmName": "დიდი ტბა",
+      "checks": {
+        "exists": true,
+        "nameMatches": true,
+        "distanceMetres": 0,
+        "nearStoredCoordinates": true,
+        "insideDistrict": true,
+        "sourcesReachable": true
+      }
+    },
+    {
+      "slug": "iveria-theotokos-church",
+      "district": "nadzaladevi",
+      "verified": true,
+      "osm": "way/75239165",
+      "osmName": "ივერიის ღმრთისმშობლის სახელობის ეკლესია",
+      "checks": {
+        "exists": true,
+        "nameMatches": true,
+        "distanceMetres": 0,
+        "nearStoredCoordinates": true,
+        "insideDistrict": true,
+        "sourcesReachable": true
+      }
+    },
+    {
+      "slug": "mushthaidi-garden",
+      "district": "didube",
+      "verified": true,
+      "osm": "way/56660039",
+      "osmName": "მუშტაიდის ბაღი",
+      "checks": {
+        "exists": true,
+        "nameMatches": true,
+        "distanceMetres": 0,
+        "nearStoredCoordinates": true,
+        "insideDistrict": true,
+        "sourcesReachable": true
+      }
+    },
+    {
+      "slug": "ministry-of-highways",
+      "district": "saburtalo",
+      "verified": true,
+      "osm": "way/1236448832",
+      "osmName": "საქართველოს ბანკის სათავო ოფისი",
+      "checks": {
+        "exists": true,
+        "nameMatches": true,
+        "distanceMetres": 0,
+        "nearStoredCoordinates": true,
+        "insideDistrict": true,
+        "sourcesReachable": true
+      }
+    },
+    {
+      "slug": "tomb-of-the-unknown-soldier",
+      "district": "vake",
+      "verified": true,
+      "osm": "way/1254439655",
+      "osmName": "უცნობი ჯარისკაცის მემორიალი",
+      "checks": {
+        "exists": true,
+        "nameMatches": true,
+        "distanceMetres": 0,
+        "nearStoredCoordinates": true,
+        "insideDistrict": true,
+        "sourcesReachable": true
+      }
+    },
+    {
+      "slug": "writers-house",
+      "district": "mtatsminda",
+      "verified": true,
+      "osm": "way/163798516",
+      "osmName": "მწერალთა სახლი",
+      "checks": {
+        "exists": true,
+        "nameMatches": true,
+        "distanceMetres": 0,
+        "nearStoredCoordinates": true,
+        "insideDistrict": true,
+        "sourcesReachable": true
+      }
+    },
+    {
+      "slug": "art-palace",
+      "district": "chugureti",
+      "verified": true,
+      "osm": "way/57038408",
+      "osmName": "საქართველოს თეატრის, მუსიკის, კინოსა და ქორეოგრაფიის სახელმწიფო მუზეუმი",
+      "checks": {
+        "exists": true,
+        "nameMatches": true,
+        "distanceMetres": 0,
+        "nearStoredCoordinates": true,
+        "insideDistrict": true,
+        "sourcesReachable": true
+      }
+    },
+    {
+      "slug": "surb-nshan",
+      "district": "krtsanisi",
+      "verified": true,
+      "osm": "way/661361748",
+      "osmName": "სურფნიშანი",
+      "checks": {
+        "exists": true,
+        "nameMatches": true,
+        "distanceMetres": 0,
+        "nearStoredCoordinates": true,
+        "insideDistrict": true,
+        "sourcesReachable": true
+      }
+    },
+    {
+      "slug": "khojivank",
+      "district": "isani",
+      "verified": true,
+      "osm": "way/380622157",
+      "osmName": "სომეხ მწერალთა და საზოგადო მოღვაწეთა პანთეონი",
+      "checks": {
+        "exists": true,
+        "nameMatches": true,
+        "distanceMetres": 0,
+        "nearStoredCoordinates": true,
+        "insideDistrict": true,
+        "sourcesReachable": true
+      }
+    },
+    {
+      "slug": "man-and-sun",
+      "district": "samgori",
+      "verified": true,
+      "osm": "way/551386185",
+      "osmName": "ადამიანი და მზე",
+      "checks": {
+        "exists": true,
+        "nameMatches": true,
+        "distanceMetres": 0,
+        "nearStoredCoordinates": true,
+        "insideDistrict": true,
+        "sourcesReachable": true
+      }
+    }
+  ]
+}

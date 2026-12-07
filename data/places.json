@@ -1,0 +1,316 @@
+[
+  {
+    "slug": "didi-gldani-lake",
+    "district": "gldani",
+    "name": "Didi Gldani Lake",
+    "nameLocal": "დიდი ტბა",
+    "kind": "Salt lake",
+    "story": "A small salt lake of tectonic origin on the left bank of the Mtkvari, near the old village of Gldani, about 900 metres long and 300 metres wide. It is fed by rain, snow and bitter saline springs, so its water is salty and almost without fish. The lake is in its old age: its surface is shrinking and its shores are covered in salt marsh grass.",
+    "howToFind": "At the northern edge of the city, beside the village of Gldani, 546 metres above sea level. Locals also call it Tetri Tba, the White Lake.",
+    "coordinates": {
+      "lat": 41.8142003,
+      "lon": 44.8371444
+    },
+    "osm": {
+      "type": "way",
+      "id": 20642088,
+      "name": "დიდი ტბა"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/way/20642088",
+    "sources": [
+      {
+        "label": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/20642088"
+      },
+      {
+        "label": "Wikipedia (ka)",
+        "url": "https://ka.wikipedia.org/wiki/%E1%83%93%E1%83%98%E1%83%93%E1%83%98_%E1%83%92%E1%83%9A%E1%83%93%E1%83%90%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%91%E1%83%90"
+      }
+    ],
+    "verified": true,
+    "verifiedAt": "2026-12-06"
+  },
+  {
+    "slug": "iveria-theotokos-church",
+    "district": "nadzaladevi",
+    "name": "Church of the Theotokos of Iveron",
+    "nameLocal": "ივერიის ღმრთისმშობლის სახელობის ეკლესია",
+    "kind": "Church",
+    "story": "In 1866 the historian Platon Ioseliani described a domeless church of the Iveron Mother of God standing on the Didube plain, between two German colonies. From 1870 railway workers settled around it, and the new quarter was named Nadzaladevi. The present church, begun in the 1890s under the public figure Grigol Charkviani on the site of the old one, was finished on 25 February 1899.",
+    "howToFind": "Eros Manjgaladze Street 1a, in the old railway quarter of Nadzaladevi.",
+    "coordinates": {
+      "lat": 41.7253303,
+      "lon": 44.8021039
+    },
+    "osm": {
+      "type": "way",
+      "id": 75239165,
+      "name": "ივერიის ღმრთისმშობლის სახელობის ეკლესია"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/way/75239165",
+    "sources": [
+      {
+        "label": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/75239165"
+      },
+      {
+        "label": "Wikipedia (ka)",
+        "url": "https://ka.wikipedia.org/wiki/%E1%83%97%E1%83%91%E1%83%98%E1%83%9A%E1%83%98%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%98%E1%83%95%E1%83%94%E1%83%A0%E1%83%98%E1%83%98%E1%83%A1_%E1%83%A6%E1%83%9B%E1%83%A0%E1%83%97%E1%83%98%E1%83%A1%E1%83%9B%E1%83%A8%E1%83%9D%E1%83%91%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%AE%E1%83%94%E1%83%9A%E1%83%9D%E1%83%91%E1%83%98%E1%83%A1_%E1%83%94%E1%83%99%E1%83%9A%E1%83%94%E1%83%A1%E1%83%98%E1%83%90"
+      }
+    ],
+    "verified": true,
+    "verifiedAt": "2026-12-06"
+  },
+  {
+    "slug": "mushthaidi-garden",
+    "district": "didube",
+    "name": "Mushthaidi Garden",
+    "nameLocal": "მუშტაიდის ბაღი",
+    "kind": "Garden",
+    "story": "Laid out in the 1830s and 1840s by Mir-Fatah-Agha, a Shia mujtahid who had fled Persia, which is where the garden takes its name. In 1935 one of the world's first children's railways opened here, and an alley of relict zelkova trees still runs through it.",
+    "howToFind": "The 1892 building of the old Caucasian silkworm station, now the State Silk Museum, is at 6 G. Tsabadze Street.",
+    "coordinates": {
+      "lat": 41.7219112,
+      "lon": 44.786378
+    },
+    "osm": {
+      "type": "way",
+      "id": 56660039,
+      "name": "მუშტაიდის ბაღი"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/way/56660039",
+    "sources": [
+      {
+        "label": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/56660039"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mushthaid_Garden"
+      }
+    ],
+    "verified": true,
+    "verifiedAt": "2026-12-06"
+  },
+  {
+    "slug": "ministry-of-highways",
+    "district": "saburtalo",
+    "name": "Former Ministry of Highways",
+    "nameLocal": "საქართველოს ბანკის სათავო ოფისი",
+    "kind": "Building",
+    "story": "Designed by George Chakhava and Zurab Jalaghania for the Ministry of Highway Construction of the Georgian SSR and finished in 1975. Chakhava was the deputy minister at the time, so he was both the client and the lead architect. The Bank of Georgia bought the 18 storey building in 2007, the same year it was listed as an immovable monument.",
+    "howToFind": "29a Yuri Gagarin Street. Today it is the Bank of Georgia headquarters.",
+    "coordinates": {
+      "lat": 41.7357447,
+      "lon": 44.7707833
+    },
+    "osm": {
+      "type": "way",
+      "id": 1236448832,
+      "name": "საქართველოს ბანკის სათავო ოფისი"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/way/1236448832",
+    "sources": [
+      {
+        "label": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/1236448832"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bank_of_Georgia_headquarters"
+      }
+    ],
+    "verified": true,
+    "verifiedAt": "2026-12-06"
+  },
+  {
+    "slug": "tomb-of-the-unknown-soldier",
+    "district": "vake",
+    "name": "Tomb of the Unknown Soldier",
+    "nameLocal": "უცნობი ჯარისკაცის მემორიალი",
+    "kind": "Memorial",
+    "story": "A memorial with an eternal flame at the top of Vake Park, for the Georgian soldiers who served and died in the Red Army during the Second World War. Sculptures made for it by Giorgi Ochiauri between 1981 and 1985 were moved to Gori Fortress in 2009. Veterans and residents still gather here on Victory Day, 9 May.",
+    "howToFind": "Climb Vake Park from the western end of Ilia Chavchavadze Avenue to the top of the hill.",
+    "coordinates": {
+      "lat": 41.7084124,
+      "lon": 44.7515329
+    },
+    "osm": {
+      "type": "way",
+      "id": 1254439655,
+      "name": "უცნობი ჯარისკაცის მემორიალი"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/way/1254439655",
+    "sources": [
+      {
+        "label": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/1254439655"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tomb_of_the_Unknown_Soldier,_Tbilisi"
+      },
+      {
+        "label": "Wikipedia: Vake Park",
+        "url": "https://en.wikipedia.org/wiki/Vake_Park"
+      }
+    ],
+    "verified": true,
+    "verifiedAt": "2026-12-06"
+  },
+  {
+    "slug": "writers-house",
+    "district": "mtatsminda",
+    "name": "Writers' House of Georgia",
+    "nameLocal": "მწერალთა სახლი",
+    "kind": "House",
+    "story": "Built between 1903 and 1905 for the entrepreneur David Sarajishvili by the architect Karl Zaar, mixing art nouveau with neobaroque, with a terrace mosaic of Villeroy and Boch tiles. In the early 1920s the Blue Horns poets met here. Since 2008 the house has again been dedicated to literature.",
+    "howToFind": "Ivane Machabeli Street 13, Sololaki.",
+    "coordinates": {
+      "lat": 41.6902494,
+      "lon": 44.7996795
+    },
+    "osm": {
+      "type": "way",
+      "id": 163798516,
+      "name": "მწერალთა სახლი"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/way/163798516",
+    "sources": [
+      {
+        "label": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/163798516"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Writers%27_House_of_Georgia"
+      }
+    ],
+    "verified": true,
+    "verifiedAt": "2026-12-06"
+  },
+  {
+    "slug": "art-palace",
+    "district": "chugureti",
+    "name": "Art Palace",
+    "nameLocal": "საქართველოს ხელოვნების სასახლე",
+    "kind": "Palace, museum",
+    "story": "Built for Duke Constantine Petrovich of Oldenburg as a gift for Agrippina Japaridze, to a design by Paul Stern that carries traces of Gothic and Islamic architecture. Since 1927 it has housed the theatre museum founded by David Arsenishvili, now more than 300,000 objects on Georgian theatre, cinema, circus, folklore, opera and ballet.",
+    "howToFind": "Ia Kargareteli Street 6. The exhibition halls open Tuesday to Sunday.",
+    "coordinates": {
+      "lat": 41.7158725,
+      "lon": 44.7942896
+    },
+    "osm": {
+      "type": "way",
+      "id": 57038408,
+      "name": "საქართველოს თეატრის, მუსიკის, კინოსა და ქორეოგრაფიის სახელმწიფო მუზეუმი"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/way/57038408",
+    "sources": [
+      {
+        "label": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/57038408"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Art_Palace_of_Georgia_-_Museum_of_Cultural_History"
+      }
+    ],
+    "verified": true,
+    "verifiedAt": "2026-12-06"
+  },
+  {
+    "slug": "surb-nshan",
+    "district": "krtsanisi",
+    "name": "Surb Nshan Church",
+    "nameLocal": "სურფნიშანი",
+    "kind": "Church",
+    "story": "An Armenian church of the Holy Seal, built between 1703 and 1711 and reconstructed in 1780. It was partially destroyed by arson in 2002 and still stands dilapidated, among the lanes of Old Tbilisi.",
+    "howToFind": "Off Aleksandre Chikvaidze Street, between the small Vertskhli lanes.",
+    "coordinates": {
+      "lat": 41.6943292,
+      "lon": 44.8047262
+    },
+    "osm": {
+      "type": "way",
+      "id": 661361748,
+      "name": "სურფნიშანი"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/way/661361748",
+    "sources": [
+      {
+        "label": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/661361748"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Surb_Nshan_Church,_Tbilisi"
+      }
+    ],
+    "verified": true,
+    "verifiedAt": "2026-12-06"
+  },
+  {
+    "slug": "khojivank",
+    "district": "isani",
+    "name": "Khojivank, Armenian Pantheon",
+    "nameLocal": "სომეხ მწერალთა და საზოგადო მოღვაწეთა პანთეონი",
+    "kind": "Cemetery",
+    "story": "In 1655 Aslan Meliq-Bebut built the church of St. Astvatsatsin here, on ground granted to his father by Shah Abbas in 1612. The church and most of the cemetery were destroyed in 1937, and most of what remained during the building of Sameba Cathedral between 1995 and 2004. A small part survives as the Armenian Pantheon, with the relocated gravestones of Armenian writers, artists and public figures.",
+    "howToFind": "Saingilo Street, in northeastern Avlabari. Open Tuesday to Sunday, 10:00 to 17:00.",
+    "coordinates": {
+      "lat": 41.6984322,
+      "lon": 44.8186113
+    },
+    "osm": {
+      "type": "way",
+      "id": 380622157,
+      "name": "სომეხ მწერალთა და საზოგადო მოღვაწეთა პანთეონი"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/way/380622157",
+    "sources": [
+      {
+        "label": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/380622157"
+      },
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khojivank_Pantheon_of_Tbilisi"
+      }
+    ],
+    "verified": true,
+    "verifiedAt": "2026-12-06"
+  },
+  {
+    "slug": "man-and-sun",
+    "district": "samgori",
+    "name": "Man and Sun",
+    "nameLocal": "ადამიანი და მზე",
+    "kind": "Monument",
+    "story": "An 80 metre stele by Zurab Tsereteli at the junction of the Kakheti Highway and the road to the airport. The figure of the man holding the sun was lifted into place on 11 January 1982 by a helicopter crew from Ukhta flying a Mi-10K, led by Gennady Maltsev.",
+    "howToFind": "Where the Kakheti Highway meets Europe Street, on the way to the airport.",
+    "coordinates": {
+      "lat": 41.6917605,
+      "lon": 44.9527263
+    },
+    "osm": {
+      "type": "way",
+      "id": 551386185,
+      "name": "ადამიანი და მზე"
+    },
+    "sourceUrl": "https://www.openstreetmap.org/way/551386185",
+    "sources": [
+      {
+        "label": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/551386185"
+      },
+      {
+        "label": "Wikipedia (ru)",
+        "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA_%D0%B8_%D1%81%D0%BE%D0%BB%D0%BD%D1%86%D0%B5"
+      }
+    ],
+    "verified": true,
+    "verifiedAt": "2026-12-06"
+  }
+]
